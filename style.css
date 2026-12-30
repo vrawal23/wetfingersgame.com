@@ -1,0 +1,40 @@
+@font-face{font-family:N;font-weight:800;src:url(n8.woff2)}
+@font-face{font-family:N;font-weight:900;src:url(n9.woff2)}
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:light}
+body{margin:0;background:#fff;color:#10264d;font:17px/1.6 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
+h1,h2,h3,nav,.big{font-family:N,ui-rounded,system-ui,sans-serif;font-weight:900;line-height:1.12;text-wrap:balance}
+.big a{overflow-wrap:anywhere}
+a{color:#0a50c8;text-underline-offset:3px}
+a:focus-visible{outline:3px solid #ffc52e;outline-offset:3px;border-radius:4px}
+.sea{background:#062a86 url(water.webp) center/cover;color:#fff}
+.in{max-width:1080px;margin:auto;padding:0 22px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;padding-block:14px;font-weight:800}
+nav a{color:#fff;text-decoration:none;padding:10px 0 6px;border-bottom:4px solid transparent}
+nav a[aria-current]{border-color:#ffc52e}
+nav img{display:block;width:104px;height:auto}
+nav a:first-child{margin-right:auto;padding:0}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end;padding-top:18px}
+.hero>div{align-self:center;padding-bottom:48px}
+.hero h1{font-size:clamp(36px,6vw,60px);margin:0 0 16px}
+.hero p{font-size:20px;max-width:28em;margin:0 0 14px}
+.hero .soon{font:800 18px N,system-ui;color:#ffd257}
+.phone{display:block;width:min(300px,100%);height:480px;object-fit:cover;object-position:top;margin:auto;border:9px solid #061334;border-bottom:0;border-radius:44px 44px 0 0}
+.top{padding-block:26px 46px}
+.top h1{font-size:clamp(34px,6vw,52px);margin:0 0 10px}
+.top p{font-size:19px;margin:0;max-width:36em}
+main.in{padding-block:12px 56px}
+.text{max-width:720px}
+h2{font-size:27px;margin:44px 0 10px}
+h3{font-size:20px;margin:28px 0 4px}
+p{margin:0 0 14px}ul{padding-left:22px;margin:0 0 14px}li{margin-bottom:6px}
+.short{background:#ffd257;color:#1d2433;margin:28px 0 8px;padding:22px 24px;border-radius:18px}
+.short p:last-child{margin:0}
+.big{font-size:clamp(20px,5vw,28px);margin:0 0 6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px 48px;}
+.two h2{margin-top:12px}
+mark{background:#ff5d8f;color:#fff;padding:1px 7px;border-radius:6px;font-weight:700}
+address{font-style:normal;white-space:pre-line}
+footer{background:#061d5c;color:#cfe0ff;padding:26px 0;font-size:15px}
+footer a{color:#fff;margin-right:18px;display:inline-block;padding:6px 0}
+@media(max-width:700px){.hero,.two{grid-template-columns:1fr}.hero{gap:8px}.hero>div{padding-bottom:18px}.phone{height:380px}nav{gap:0 18px}nav a:first-child{width:100%;margin:0}}
